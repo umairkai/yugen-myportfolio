@@ -1,0 +1,70 @@
+:root {
+  --color-paper: #f5f3ee;
+  --color-ink: #191916;
+  --color-muted: #494944;
+  --color-rule: #c9c5bb;
+  --color-focus: #37365b;
+
+  --font-body: system-ui, sans-serif;
+  --font-display: var(--font-body);
+  --font-editorial: Georgia, serif;
+  --font-mono: ui-monospace, monospace;
+  --text-small: 0.9375rem;
+  --text-body: 1rem;
+  --text-heading: 1.25rem;
+  --text-display: clamp(3rem, 8vw, 7.5rem);
+  --leading-body: 1.6;
+  --leading-display: 0.97;
+  --tracking-display: -0.045em;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --target-min: 2.75rem;
+
+  --page-gutter: var(--space-6);
+  --page-max: 90rem;
+  --grid-gap: var(--space-4);
+  --grid-columns: 4;
+  --reading-width: 45ch;
+
+  --motion-fast: 140ms;
+  --motion-standard: 240ms;
+  --motion-ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --motion-ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+/* Breakpoints and grid tokens are paired here so media queries use native CSS. */
+@media (min-width: 48rem) {
+  :root {
+    --page-gutter: var(--space-8);
+    --grid-gap: var(--space-6);
+    --grid-columns: 8;
+  }
+}
+
+@media (min-width: 64rem) {
+  :root {
+    --page-gutter: var(--space-12);
+    --grid-columns: 12;
+  }
+}
+
+@media (min-width: 90rem) {
+  :root {
+    --page-gutter: var(--space-16);
+    --grid-gap: var(--space-8);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-fast: 0ms;
+    --motion-standard: 0ms;
+  }
+}

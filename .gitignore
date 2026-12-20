@@ -1,0 +1,27 @@
+node_modules/
+.next/
+out/
+build/
+dist/
+coverage/
+playwright-report/
+test-results/
+next-env.d.ts
+*.tsbuildinfo
+npm-debug.log*
+
+.env
+.env.*
+!.env.example
+.vercel/
+
+/references/
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+# Local reference and review videos
+docs/**/*.mov
+docs/**/*.mp4
+docs/**/*.webm
+
